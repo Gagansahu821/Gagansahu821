@@ -4,7 +4,7 @@ $$\mathcal{Hi\ there,\ I'm\ Gagan\ Sahu\ 👋}$$
 
 $$\mathbf{🎓\ B.Tech\ Computer\ Science\ Engineering\ Student}$$
 
-$$\texttt{💻\ Frontend\ Developer\ |\ Problem\ Solver\ |\ Open\ Source\ Learner}$$
+$$\texttt{💻\ MERN STACK\ Developer\ |\ Problem\ Solver\ |\ Open\ Source Contributer}$$
 <br>
 ## 📚 Tech Stack
 * `C++`
@@ -21,6 +21,9 @@ $$\texttt{💻\ Frontend\ Developer\ |\ Problem\ Solver\ |\ Open\ Source\ Learne
 * `Machine Learning`
 * `Agentic AI`
 <br>
+## 🚀 Internship
+* `QSkill (Frontend Developer)`
+* `Axlero Innovative Solution (MERN Stack Developper`
 
 ## 🤝 Connect with Me
 * LinkedIn: https://linkedin.com/in/gagan-sahu-7b97b0327
