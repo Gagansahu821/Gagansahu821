@@ -30,6 +30,7 @@ $$\texttt{💻\ MERN STACK\ Developer\ |\ Problem\ Solver\ |\ Open\ Source Contr
 * LeetCode: https://leetcode.com/u/Gagansahu/
 * GitHub: https://github.com/Gagansahu821
 * Coding Ninjas: https://www.naukri.com/code360/profile/235facb8-e555-4386-a403-b5515a2666d9
+* Portfolio: [https://gagan-portfolio-three-zeta.vercel.app/](https://gagan-portfolio-three-zeta.vercel.app/)
 <br>
 
 ## 🌐 Socials
